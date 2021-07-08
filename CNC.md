@@ -1,6 +1,6 @@
-## Projet : Céramique numérique ##
-## Cours associé : Objets Augmentés ##
-## Secteur : Design Objet ##
+**Projet : Céramique numérique**
+**Cours associé : Objets Augmentés**
+**Secteur : Design Objet**
 
 1. Ouverture du fichier
 2. Mise à l’échelle
