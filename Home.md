@@ -3,7 +3,7 @@ Welcome to the Documentation-Machines wiki!
 Here you will find all documentation on machines available in the lan (room 410 ?).
 
 - 3D printing with ultimaker
-- CNC with soldering iron
+- [CNC with soldering iron](https://github.com/lan-ensad-co/Documentation-Machines/wiki/CNC---fer-%C3%A0-souder)
 - embroidering machine
 - plotter
 
