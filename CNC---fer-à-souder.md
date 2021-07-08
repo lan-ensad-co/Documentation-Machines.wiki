@@ -21,7 +21,7 @@ On peut ensuite rouvrir le logiciel de contrôle de la CNC par les commandes sui
 cd Documents/ugs-platform-linux/
 cd bin
 sudo ./ugs platform
-# cliquer sur ok (p)
+cliquer sur ok (p)
 
 Il existe une macro pour régler la hauteur de l’outil, en utilisant le bloc imprimer en 3D et en fixant la pince croco conductrice sur l’objet conducteur servant à faire la mise à niveau. Fixer l’origine de la machine manuellement puis cliquer sur le bouton « reset 0 ».
 
